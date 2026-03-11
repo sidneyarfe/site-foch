@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schelb & Foch Advogados Associados | Estratégia Tributária e Patrimonial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --navy: #0D2B5E;
+            --navy-medium: #1A3F7A;
+            --gold: #C8A84B;
+            --gold-hover: #B8963A;
+            --white: #FFFFFF;
+            --off-white: #F5F5F3;
+            --bg-dark: #071929;
+            --text-primary: #1A1A1A;
+            --text-secondary: #5C5C5C;
+            --text-on-dark: #FFFFFF;
+            --text-on-dark-muted: #FFFFFFCC;
+            --gold-border: #C8A84B33;
+            --border-light: #E5E5E5;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-primary);
+            line-height: 1.6;
+            background: var(--white);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: var(--navy);
+            padding: 24px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-group {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .logo-mark {
+            width: 44px;
+            height: 44px;
+            background: var(--gold);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .logo-name {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--text-on-dark);
+        }
+
+        .logo-sub {
+            font-size: 9px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            color: var(--gold);
+        }
+
+        .nav {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .nav a {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-on-dark);
+            transition: color 0.3s ease;
+        }
+
+        .nav a:hover {
+            color: var(--gold);
+        }
+
+        .btn-header {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 12px 24px;
+            border-radius: 2px;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-header:hover {
+            background: var(--gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(200, 168, 75, 0.3);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(160deg, #0D2B5E 0%, #0A1F45 60%, #071929 100%);
+            padding: 100px 120px 120px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+            align-items: center;
+            max-width: 900px;
+        }
+
+        .gold-divider {
+            width: 60px;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        .hero-headline {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 56px;
+            font-weight: 600;
+            color: var(--text-on-dark);
+            line-height: 1.15;
+            letter-spacing: -1px;
+        }
+
+        .hero-subheadline {
+            font-size: 16px;
+            color: var(--text-on-dark-muted);
+            line-height: 1.75;
+            max-width: 760px;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: -2px;
+        }
+
+        .hero-stat-desc {
+            font-size: 14px;
+            color: var(--text-on-dark-muted);
+            text-align: center;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 16px 40px;
+            border-radius: 2px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(200, 168, 75, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-on-dark);
+            border: 1.5px solid var(--text-on-dark);
+            padding: 16px 40px;
+            border-radius: 2px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* ===== ABOUT ===== */
+        .about {
+            background: var(--white);
+            padding: 100px 120px;
+            display: flex;
+            gap: 80px;
+            align-items: flex-start;
+        }
+
+        .about-text {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .section-tag {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            color: var(--gold);
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            font-weight: 600;
+            color: var(--navy);
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        .about-text p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.75;
+        }
+
+        .about-stats {
+            flex: 0 0 320px;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            justify-content: center;
+        }
+
+        .stat-item {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--gold-border);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .stat-item:last-child {
+            border-bottom: none;
+        }
+
+        .stat-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: -1px;
+        }
+
+        .stat-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* ===== SERVICES ===== */
+        .services {
+            background: var(--off-white);
+            padding: 100px 120px;
+            text-align: center;
+        }
+
+        .services-header {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .services-subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            max-width: 650px;
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--border-light);
+            padding: 32px;
+            border-radius: 4px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: var(--gold);
+            box-shadow: 0 8px 24px rgba(13, 43, 94, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .service-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gold);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--navy);
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .service-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .service-desc {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .service-benefit {
+            background: #0D2B5E0D;
+            padding: 10px 16px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--navy);
+            line-height: 1.5;
+        }
+
+        .services-row-2 {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+        }
+
+        .service-card-wide {
+            width: 100%;
+            max-width: 580px;
+        }
+
+        /* ===== HOW WE WORK ===== */
+        .how-we-work {
+            background: var(--navy);
+            padding: 100px 120px;
+            text-align: center;
+            color: var(--text-on-dark);
+        }
+
+        .hww-header {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .hww-header .section-title {
+            color: var(--text-on-dark);
+        }
+
+        .hww-header .gold-divider {
+            margin: 0 auto;
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+        }
+
+        .step {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            text-align: left;
+        }
+
+        .step-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 56px;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: -2px;
+        }
+
+        .step-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--text-on-dark);
+        }
+
+        .step-desc {
+            font-size: 14px;
+            color: var(--text-on-dark-muted);
+            line-height: 1.7;
+        }
+
+        /* ===== WHY US ===== */
+        .why-us {
+            background: var(--white);
+            padding: 100px 120px;
+            text-align: center;
+        }
+
+        .why-us-header {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .why-us-subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .differentials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .diff-card {
+            text-align: left;
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .diff-icon {
+            width: 32px;
+            height: 32px;
+            color: var(--gold);
+            font-size: 28px;
+        }
+
+        .diff-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .diff-desc {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ===== FAQ ===== */
+        .faq {
+            background: var(--off-white);
+            padding: 100px 120px;
+            text-align: center;
+        }
+
+        .faq-header {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .faq-item {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border-light);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--text-primary);
+            user-select: none;
+        }
+
+        .faq-question .icon {
+            font-size: 20px;
+            color: var(--gold);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question .icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 12px;
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* ===== CTA FINAL ===== */
+        .cta-final {
+            background: linear-gradient(160deg, #0D2B5E 0%, #0A1F45 50%, #071929 100%);
+            padding: 100px 120px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .cta-final .section-title {
+            color: var(--text-on-dark);
+            font-size: 48px;
+            max-width: 800px;
+        }
+
+        .cta-final-text {
+            font-size: 16px;
+            color: var(--text-on-dark-muted);
+            max-width: 700px;
+            line-height: 1.75;
+        }
+
+        .cta-contacts {
+            display: flex;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .contact-card {
+            background: transparent;
+            border: 1px solid #FFFFFF1A;
+            padding: 24px 40px;
+            border-radius: 4px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            color: var(--text-on-dark);
+        }
+
+        .contact-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .contact-oab {
+            font-size: 12px;
+            color: var(--text-on-dark-muted);
+        }
+
+        .contact-whatsapp {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            justify-content: center;
+            margin-top: 4px;
+        }
+
+        .contact-whatsapp a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--gold);
+            transition: color 0.3s ease;
+        }
+
+        .contact-whatsapp a:hover {
+            color: var(--gold-hover);
+        }
+
+        .email-row {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            justify-content: center;
+            margin-top: 8px;
+        }
+
+        .email-row a {
+            font-size: 14px;
+            color: var(--text-on-dark-muted);
+            transition: color 0.3s ease;
+        }
+
+        .email-row a:hover {
+            color: var(--gold);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--bg-dark);
+            padding: 48px 120px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            color: var(--text-on-dark);
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 80px;
+        }
+
+        .footer-logo-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 320px;
+        }
+
+        .footer-logo-row {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .footer-logo-mark {
+            width: 36px;
+            height: 36px;
+            background: var(--gold);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .footer-logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .footer-logo-name {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        .footer-logo-sub {
+            font-size: 8px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            color: var(--gold);
+        }
+
+        .footer-tagline {
+            font-size: 13px;
+            color: var(--text-on-dark-muted);
+            line-height: 1.6;
+        }
+
+        .footer-nav {
+            display: flex;
+            gap: 80px;
+        }
+
+        .footer-nav-col {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .footer-nav-title {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--gold);
+            text-transform: uppercase;
+        }
+
+        .footer-nav-col a, .footer-nav-col p {
+            font-size: 13px;
+            color: var(--text-on-dark-muted);
+            transition: color 0.3s ease;
+        }
+
+        .footer-nav-col a:hover {
+            color: var(--gold);
+        }
+
+        .footer-divider {
+            height: 1px;
+            background: #FFFFFF0D;
+            width: 100%;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: #FFFFFF4D;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1200px) {
+            .header {
+                padding: 20px 60px;
+            }
+            .hero {
+                padding: 80px 60px;
+            }
+            .about {
+                padding: 80px 60px;
+                flex-direction: column;
+                gap: 60px;
+            }
+            .about-stats {
+                flex: 1;
+                width: 100%;
+            }
+            .services {
+                padding: 80px 60px;
+            }
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .services-row-2 {
+                flex-direction: column;
+                align-items: center;
+            }
+            .service-card-wide {
+                max-width: 100%;
+            }
+            .how-we-work {
+                padding: 80px 60px;
+            }
+            .steps-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+            .why-us {
+                padding: 80px 60px;
+            }
+            .differentials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .faq {
+                padding: 80px 60px;
+            }
+            .faq-list {
+                max-width: 100%;
+            }
+            .cta-final {
+                padding: 80px 60px;
+            }
+            .cta-contacts {
+                flex-direction: column;
+                gap: 24px;
+            }
+            .footer {
+                padding: 48px 60px;
+            }
+            .footer-top {
+                gap: 60px;
+            }
+            .footer-nav {
+                gap: 60px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 16px 24px;
+                flex-direction: column;
+                gap: 16px;
+            }
+            .nav {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+            .hero {
+                padding: 60px 24px;
+                gap: 32px;
+                min-height: auto;
+            }
+            .hero-headline {
+                font-size: 36px;
+            }
+            .hero-stat-num {
+                font-size: 48px;
+            }
+            .hero-ctas {
+                flex-direction: column;
+                width: 100%;
+            }
+            .btn-primary, .btn-secondary {
+                width: 100%;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .services-row-2 {
+                flex-direction: column;
+            }
+            .service-card-wide {
+                max-width: 100%;
+            }
+            .steps-container {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .differentials-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-top {
+                flex-direction: column;
+            }
+            .footer-nav {
+                flex-direction: column;
+                gap: 24px;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="logo-group">
+            <div class="logo-mark">SF</div>
+            <div class="logo-text">
+                <div class="logo-name">SCHELB & FOCH</div>
+                <div class="logo-sub">ADVOGADOS ASSOCIADOS</div>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#about">Quem Somos</a>
+            <a href="#services">Serviços</a>
+            <a href="#how-we-work">Como Trabalhamos</a>
+            <a href="#contact">Contato</a>
+            <button class="btn-header" onclick="scrollToContact()">Falar com especialista</button>
+        </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero fade-in">
+        <div class="hero-content">
+            <div class="gold-divider"></div>
+            <h1 class="hero-headline">Estratégia tributária e patrimonial que protege o que você construiu.</h1>
+            <p class="hero-subheadline">A Schelb & Foch é um escritório especializado em direito tributário e planejamento patrimonial, liderado diretamente pelos sócios Gregor Foch e Vinícius Schelb. Atuamos para empresas e pessoas físicas que precisam de mais do que aconselhamento jurídico — precisam de um parceiro estratégico que entenda o que está em jogo.</p>
+        </div>
+        <div class="hero-stat">
+            <div class="hero-stat-num">R$ 10M+</div>
+            <div class="hero-stat-desc">em débitos tributários transacionados em 2024/2025</div>
+        </div>
+        <div class="hero-ctas">
+            <button class="btn-primary" onclick="window.open('https://wa.me/5521998459876')">Falar com um especialista</button>
+            <button class="btn-secondary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Conheça nossos serviços</button>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about fade-in">
+        <div class="about-text">
+            <div class="section-tag">Quem Somos</div>
+            <h2 class="section-title">Mais do que advogados. Seus parceiros estratégicos.</h2>
+            <div class="gold-divider"></div>
+            <p>O Schelb & Foch nasceu da convicção de que advocacia tributária de verdade exige muito mais do que conhecimento técnico — exige comprometimento real com os objetivos de cada cliente.</p>
+            <p>Liderado pelos sócios Gregor Foch (OAB/RJ 184.402) e Vinícius Schelb (OAB/RJ 267.868), o escritório atua com uma premissa simples: por trás de cada processo, há pessoas, patrimônios e legados a serem preservados.</p>
+            <p>Cada cliente recebe atenção direta dos sócios, estratégias construídas sob medida e uma postura proativa — antecipando cenários antes que se tornem problemas.</p>
+        </div>
+        <div class="about-stats">
+            <div class="stat-item">
+                <div class="stat-num">R$ 10M+</div>
+                <div class="stat-desc">em débitos tributários transacionados em 2024/2025</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">2</div>
+                <div class="stat-desc">sócios fundadores com OAB/RJ ativa e atuação direta em cada caso</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">100%</div>
+                <div class="stat-desc">dos clientes atendidos diretamente pelos sócios — cada caso é prioridade</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="services fade-in">
+        <div class="services-header">
+            <div class="section-tag">Nossos Serviços</div>
+            <h2 class="section-title">Soluções jurídicas estratégicas</h2>
+            <div class="gold-divider" style="margin: 0 auto;"></div>
+            <p class="services-subtitle">Cada serviço é desenhado para gerar clareza, eficiência e resultados concretos para a sua situação.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">⚖️</div>
+                <h3 class="service-title">Transação Tributária</h3>
+                <p class="service-desc">Negociamos diretamente com a administração tributária para regularizar débitos nas condições mais favoráveis possíveis. Analisamos a viabilidade, conduzimos as negociações e elaboramos os termos do acordo — com o histórico de mais de R$ 10 milhões transacionados com sucesso em 2024/2025.</p>
+                <div class="service-benefit">Ideal para quem quer regularizar passivos tributários sem comprometer o fluxo de caixa.</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">↩️</div>
+                <h3 class="service-title">Recuperação de Créditos</h3>
+                <p class="service-desc">Identificamos tributos pagos indevidamente ou passíveis de compensação que muitas empresas simplesmente desconhecem. Cuidamos de todos os procedimentos administrativos e judiciais para garantir a recuperação, seja por restituição, compensação ou aproveitamento futuro.</p>
+                <div class="service-benefit">Ideal para quem quer transformar pagamentos excessivos de impostos em crédito real.</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🗺️</div>
+                <h3 class="service-title">Planejamento Tributário</h3>
+                <p class="service-desc">Desenvolvemos estratégias alinhadas à realidade de cada cliente para minimizar legalmente a carga tributária. Avaliamos o regime fiscal mais adequado, mapeamos incentivos fiscais disponíveis e otimizamos operações financeiras — para que o crescimento do seu patrimônio não seja sufocado por impostos evitáveis.</p>
+                <div class="service-benefit">Ideal para quem quer crescer com segurança e pagar apenas o que é devido por lei.</div>
+            </div>
+        </div>
+        <div class="services-row-2">
+            <div class="service-card service-card-wide">
+                <div class="service-icon">🛡️</div>
+                <h3 class="service-title">Contencioso Tributário</h3>
+                <p class="service-desc">Representamos e defendemos nossos clientes em todas as instâncias — administrativa e judicial. Da elaboração de defesas e recursos à condução de ações complexas, atuamos com firmeza para contestar autuações indevidas, anular cobranças e reverter decisões desfavoráveis.</p>
+                <div class="service-benefit">Ideal para quem está enfrentando autuações fiscais e precisa de defesa técnica especializada.</div>
+            </div>
+            <div class="service-card service-card-wide">
+                <div class="service-icon">🌳</div>
+                <h3 class="service-title">Planejamento Sucessório</h3>
+                <p class="service-desc">Estruturamos a transferência de bens e ativos de forma legal, eficiente e segura para as próximas gerações. Criamos estruturas jurídicas que minimizam a carga tributária na sucessão, evitam conflitos familiares e garantem que a vontade do titular seja cumprida — preservando o valor e a continuidade do patrimônio construído ao longo de anos.</p>
+                <div class="service-benefit">Ideal para quem quer proteger o legado familiar e garantir uma transição tranquila.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW WE WORK ===== -->
+    <section id="how-we-work" class="how-we-work fade-in">
+        <div class="hww-header">
+            <div class="section-tag">Como Trabalhamos</div>
+            <h2 class="section-title">Do primeiro contato à solução</h2>
+            <div class="gold-divider"></div>
+        </div>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-num">01</div>
+                <h3 class="step-title">Escuta e diagnóstico</h3>
+                <p class="step-desc">Começamos ouvindo. Em uma conversa direta com os sócios, entendemos sua situação, seus objetivos e o que está em risco. Nenhuma resposta antes de entender o problema com profundidade.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">02</div>
+                <h3 class="step-title">Análise técnica</h3>
+                <p class="step-desc">Nossa equipe realiza um levantamento detalhado da situação fiscal, patrimonial ou contenciosa. Mapeamos riscos, oportunidades e os caminhos juridicamente mais vantajosos disponíveis para o seu caso.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">03</div>
+                <h3 class="step-title">Estratégia sob medida</h3>
+                <p class="step-desc">Apresentamos um plano de atuação claro, com objetivos definidos e expectativas realistas. Sem promessas vagas — apenas o que é legalmente possível e estrategicamente viável.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">04</div>
+                <h3 class="step-title">Execução e acompanhamento</h3>
+                <p class="step-desc">Atuamos com proximidade em todas as etapas, mantendo o cliente informado e ajustando a estratégia conforme o cenário evolui. Você nunca fica no escuro sobre o andamento do seu caso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section id="why-us" class="why-us fade-in">
+        <div class="why-us-header">
+            <div class="section-tag">Por que nós</div>
+            <h2 class="section-title">O que nos faz ser a escolha certa</h2>
+            <div class="gold-divider" style="margin: 0 auto;"></div>
+            <p class="why-us-subtitle">Expertise técnica e comprometimento real — não são promessas, são nossos princípios de atuação.</p>
+        </div>
+        <div class="differentials-grid">
+            <div class="diff-card">
+                <div class="diff-icon">📊</div>
+                <h3 class="diff-title">Resultados documentados, não retórica</h3>
+                <p class="diff-desc">Em 2024/2025, transacionamos mais de R$ 10 milhões em débitos tributários. Esse número representa impacto financeiro concreto para os nossos clientes.</p>
+            </div>
+            <div class="diff-card">
+                <div class="diff-icon">👥</div>
+                <h3 class="diff-title">Atenção direta dos sócios</h3>
+                <p class="diff-desc">Aqui, os sócios fundadores estão envolvidos ativamente em cada caso. Você não é atendido por um estagiário e depois esquecido numa fila. Conhecem o seu processo pelo nome.</p>
+            </div>
+            <div class="diff-card">
+                <div class="diff-icon">🎯</div>
+                <h3 class="diff-title">Soluções construídas para você</h3>
+                <p class="diff-desc">Não existe solução padrão aqui. Cada estratégia é desenvolvida a partir da realidade específica do cliente — sua empresa, seu patrimônio, sua família, seu momento.</p>
+            </div>
+            <div class="diff-card">
+                <div class="diff-icon">❤️</div>
+                <h3 class="diff-title">Rigor técnico com abordagem humana</h3>
+                <p class="diff-desc">Sabemos que cada caso tem um peso real na vida de quem nos procura. Por isso, combinamos precisão jurídica com escuta genuína — a melhor solução técnica alinhada aos seus objetivos reais.</p>
+            </div>
+            <div class="diff-card">
+                <div class="diff-icon">🎯</div>
+                <h3 class="diff-title">Proatividade antes da crise</h3>
+                <p class="diff-desc">Não esperamos o problema chegar. Nossa atuação inclui monitorar mudanças legislativas, antecipar riscos e identificar oportunidades tributárias antes que o cenário se feche.</p>
+            </div>
+            <div class="diff-card">
+                <div class="diff-icon">👁️</div>
+                <h3 class="diff-title">Transparência em cada etapa</h3>
+                <p class="diff-desc">Comunicamos com clareza o que está acontecendo, o que é possível e o que não é. Sem juridiquês desnecessário. Sem promessas que não podemos cumprir.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq fade-in">
+        <div class="faq-header">
+            <div class="section-tag">FAQ</div>
+            <h2 class="section-title">Dúvidas comuns antes de nos contatar</h2>
+            <div class="gold-divider" style="margin: 0 auto;"></div>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <span>O escritório atende tanto pessoas físicas quanto empresas?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="faq-answer">Sim. Atuamos com pessoas físicas de patrimônio relevante — especialmente em planejamento sucessório e recuperação de créditos — e com empresas de todos os portes que enfrentam desafios tributários. A abordagem é sempre personalizada para cada perfil.</div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <span>O que é transação tributária e como posso saber se tenho débitos elegíveis?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="faq-answer">Transação tributária é um mecanismo legal que permite negociar débitos com a Receita Federal ou com a Procuradoria da Fazenda Nacional, obtendo condições diferenciadas de pagamento e reduções de multas e juros. Para saber se o seu caso se enquadra, basta entrar em contato — fazemos uma análise inicial sem compromisso.</div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <span>Como funciona a recuperação de créditos tributários?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="faq-answer">Realizamos um levantamento dos tributos pagos nos últimos cinco anos para identificar pagamentos indevidos ou valores passíveis de compensação. Se identificarmos créditos recuperáveis, conduzimos todo o processo administrativo ou judicial — o cliente não precisa se preocupar com burocracia.</div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <span>Planejamento sucessório é só para quem tem muito patrimônio?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="faq-answer">Não necessariamente. Qualquer pessoa com imóveis, participações societárias, investimentos ou negócios familiares pode se beneficiar de um planejamento bem estruturado — reduzindo a carga tributária na transmissão e evitando conflitos entre herdeiros no futuro.</div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <span>O atendimento é presencial ou online?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="faq-answer">Atendemos de ambas as formas. Temos estrutura para conduzir reuniões e acompanhar casos remotamente, com a mesma qualidade e atenção de um atendimento presencial.</div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <span>Como começar?</span>
+                    <span class="icon">+</span>
+                </div>
+                <div class="faq-answer">O primeiro passo é simples: entre em contato pelo WhatsApp ou e-mail. Um dos sócios vai ouvir sua situação e indicar qual o melhor caminho a partir daí. Sem custo e sem compromisso inicial.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section id="contact" class="cta-final fade-in">
+        <div class="gold-divider"></div>
+        <h2 class="section-title">Pronto para proteger o que você construiu?</h2>
+        <p class="cta-final-text">Cada dia sem a estratégia tributária e patrimonial certa pode representar impostos pagos a mais, débitos acumulando juros ou um patrimônio exposto a riscos evitáveis. A Schelb & Foch está pronta para ouvir sua situação e apresentar caminhos concretos. Sem enrolação, sem promessas vazias — só o que é possível fazer por você, com clareza e comprometimento.</p>
+        <button class="btn-primary" onclick="window.open('https://wa.me/5521998459876')">Falar com um especialista agora</button>
+        <div class="cta-contacts">
+            <div class="contact-card">
+                <div class="contact-name">Gregor Foch</div>
+                <div class="contact-oab">OAB/RJ 184.402</div>
+                <div class="contact-whatsapp">
+                    <span>📱</span>
+                    <a href="https://wa.me/5521998459876" target="_blank">(21) 99845-9876</a>
+                </div>
+            </div>
+            <div class="contact-card">
+                <div class="contact-name">Vinícius Schelb</div>
+                <div class="contact-oab">OAB/RJ 267.868</div>
+                <div class="contact-whatsapp">
+                    <span>📱</span>
+                    <a href="https://wa.me/5522999019404" target="_blank">(22) 99901-9404</a>
+                </div>
+            </div>
+        </div>
+        <div class="email-row">
+            <span>✉️</span>
+            <a href="mailto:schelb.foch@gmail.com">schelb.foch@gmail.com</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo-group">
+                <div class="footer-logo-row">
+                    <div class="footer-logo-mark">SF</div>
+                    <div class="footer-logo-text">
+                        <div class="footer-logo-name">SCHELB & FOCH</div>
+                        <div class="footer-logo-sub">ADVOGADOS ASSOCIADOS</div>
+                    </div>
+                </div>
+                <p class="footer-tagline">Estratégia tributária e patrimonial de alto padrão.</p>
+            </div>
+            <div class="footer-nav">
+                <div class="footer-nav-col">
+                    <div class="footer-nav-title">Navegação</div>
+                    <a href="#about">Quem Somos</a>
+                    <a href="#services">Serviços</a>
+                    <a href="#how-we-work">Como Trabalhamos</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-nav-col">
+                    <div class="footer-nav-title">Contato</div>
+                    <p><a href="https://wa.me/5521998459876" target="_blank">WhatsApp Gregor: (21) 99845-9876</a></p>
+                    <p><a href="https://wa.me/5522999019404" target="_blank">WhatsApp Vinícius: (22) 99901-9404</a></p>
+                    <p><a href="mailto:schelb.foch@gmail.com">schelb.foch@gmail.com</a></p>
+                    <p>Rio de Janeiro, RJ — Brasil</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <p>© 2025 Schelb & Foch Advogados Associados. Todos os direitos reservados.</p>
+            <p>Sigilo e discrição profissional garantidos em todas as interações.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll function
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // FAQ toggle
+        function toggleFaq(element) {
+            element.classList.toggle('active');
+        }
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+            observer.observe(el);
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+
+        // Counter animation for stats (optional)
+        function animateCounter(el, target, duration = 2000) {
+            let current = 0;
+            const increment = target / (duration / 16);
+
+            const counter = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    el.textContent = target.toLocaleString('pt-BR');
+                    clearInterval(counter);
+                } else {
+                    el.textContent = Math.floor(current).toLocaleString('pt-BR');
+                }
+            }, 16);
+        }
+
+        // Initialize counters on scroll
+        const statsObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNums = entry.target.querySelectorAll('.stat-num, .hero-stat-num');
+                    statNums.forEach(num => {
+                        const text = num.textContent.replace(/[^0-9]/g, '');
+                        if (text) {
+                            animateCounter(num, parseInt(text));
+                        }
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.about, .hero').forEach(el => {
+            statsObserver.observe(el);
+        });
+    </script>
+</body>
+</html>
